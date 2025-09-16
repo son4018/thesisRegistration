@@ -1,0 +1,1 @@
+A web-based system with user management, CRUD functionality, and advanced search/filtration for thesis records (functions as a digital archive).
